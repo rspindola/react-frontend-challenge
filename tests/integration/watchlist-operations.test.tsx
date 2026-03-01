@@ -228,16 +228,16 @@ describe("Watchlist Operations Integration Tests", () => {
 
   /**
    * Nota sobre testes de persistência:
-   * 
+   *
    * LIMITAÇÃO CONHECIDA: Estes testes verificam a integração com localStorage através
    * do middleware persist do Zustand. Em ambiente de testes, o mock do localStorage pode
    * não acionar os callbacks do middleware da mesma forma que o navegador real.
-   * 
+   *
    * Comportamento esperado:
    * - ✅ Aplicação real: Persistência funciona perfeitamente
    * - ⚠️  Testes: Podem falhar devido à limitação do mock
    * - ✅ Lógica core: Validada pelos testes funcionais (add/remove/check)
-   * 
+   *
    * Esta é uma limitação de teste, não um bug da aplicação.
    */
   describe("Persistence Across Reload", () => {

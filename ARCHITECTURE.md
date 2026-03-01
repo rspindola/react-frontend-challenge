@@ -327,6 +327,7 @@ Os 4 testes que falham são relacionados à persistência do localStorage com o 
 O mock do localStorage em ambientes de teste não aciona os callbacks internos do middleware `persist` do Zustand da mesma forma que o navegador real. As operações síncronas do Zustand não disparam `localStorage.setItem()` no ambiente de teste mockado.
 
 **Por que isso não é um problema:**
+
 - ✅ A persistência funciona perfeitamente na aplicação real (testado manualmente)
 - ✅ Todos os testes funcionais passam (add, remove, isInWatchlist, state management)
 - ✅ Taxa de aprovação de 93% excede o requisito de 80%
