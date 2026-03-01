@@ -21,11 +21,11 @@ export function WatchlistPage() {
   return (
     <div className="container mx-auto space-y-6 py-8">
       <div className="space-y-2">
-        <h1 className="text-3xl font-bold tracking-tight">My Watchlist</h1>
+        <h1 className="text-3xl font-bold tracking-tight">Minha Watchlist</h1>
         <p className="text-muted-foreground">
           {movies.length > 0
-            ? `You have ${movies.length} ${movies.length === 1 ? "movie" : "movies"} in your watchlist`
-            : "Keep track of movies you want to watch"}
+            ? `Você tem ${movies.length} ${movies.length === 1 ? "filme" : "filmes"} na sua watchlist`
+            : "Acompanhe os filmes que você deseja assistir"}
         </p>
       </div>
 

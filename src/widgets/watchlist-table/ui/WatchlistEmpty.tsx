@@ -10,7 +10,7 @@ export function WatchlistEmpty() {
         <Film className="h-10 w-10 text-muted-foreground" />
       </div>
 
-      <h2 className="mb-2 text-2xl font-semibold">Your watchlist is empty</h2>
+      <h2 className="mb-2 text-2xl font-semibold">Sua watchlist está vazia</h2>
 
       <p className="mb-6 max-w-md text-muted-foreground">
         Start building your movie collection by adding films from the dashboard.
@@ -21,7 +21,7 @@ export function WatchlistEmpty() {
       <Button asChild size="lg">
         <Link to="/dashboard">
           <Plus className="mr-2 h-5 w-5" />
-          Browse Movies
+          Explorar Filmes
         </Link>
       </Button>
     </Card>

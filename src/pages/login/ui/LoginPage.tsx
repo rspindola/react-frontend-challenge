@@ -40,7 +40,7 @@ export function LoginPage() {
             CineDash
           </CardTitle>
           <CardDescription className="text-center">
-            Enter your credentials to access your movie collection
+            Entre com suas credenciais para acessar sua coleção de filmes
           </CardDescription>
         </CardHeader>
 
@@ -56,7 +56,7 @@ export function LoginPage() {
               <Input
                 id="email"
                 type="email"
-                placeholder="curator@cinedash.com"
+                placeholder="curador@cinedash.com"
                 {...register("email")}
                 aria-invalid={!!errors.email}
                 disabled={isSubmitting}
@@ -78,7 +78,7 @@ export function LoginPage() {
               <Input
                 id="password"
                 type="password"
-                placeholder="Enter your password"
+                placeholder="Digite sua senha"
                 {...register("password")}
                 aria-invalid={!!errors.password}
                 disabled={isSubmitting}
@@ -93,7 +93,7 @@ export function LoginPage() {
 
           <CardFooter>
             <Button type="submit" className="w-full" disabled={isSubmitting}>
-              {isSubmitting ? "Signing in..." : "Sign In"}
+              {isSubmitting ? "Entrando..." : "Entrar"}
             </Button>
           </CardFooter>
         </form>

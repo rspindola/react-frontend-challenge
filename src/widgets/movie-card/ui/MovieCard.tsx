@@ -74,7 +74,7 @@ export function MovieCard({ movie, onWatchlistToggle }: MovieCardProps) {
             />
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-muted">
-              <span className="text-sm text-muted-foreground">No Image</span>
+              <span className="text-sm text-muted-foreground">Sem Imagem</span>
             </div>
           )}
 
@@ -109,7 +109,7 @@ export function MovieCard({ movie, onWatchlistToggle }: MovieCardProps) {
 
           {/* Overview */}
           <p className="text-xs text-muted-foreground line-clamp-2">
-            {movie.overview || "No overview available."}
+            {movie.overview || "Sinopse não disponível."}
           </p>
         </CardContent>
       </Link>
@@ -125,12 +125,12 @@ export function MovieCard({ movie, onWatchlistToggle }: MovieCardProps) {
           {inWatchlist ? (
             <>
               <BookmarkCheck className="mr-2 h-4 w-4" />
-              In Watchlist
+              Na Watchlist
             </>
           ) : (
             <>
               <BookmarkPlus className="mr-2 h-4 w-4" />
-              Add to Watchlist
+              Adicionar à Watchlist
             </>
           )}
         </Button>

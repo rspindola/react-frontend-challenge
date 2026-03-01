@@ -71,13 +71,13 @@ export function FilterBar({ filters, onChange, onClear }: FilterBarProps) {
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
           <Filter className="h-4 w-4" />
-          <h3 className="font-semibold">Filters</h3>
+          <h3 className="font-semibold">Filtros</h3>
         </div>
 
         {hasActiveFilters && (
           <Button variant="ghost" size="sm" onClick={onClear} className="h-8">
             <X className="h-4 w-4 mr-1" />
-            Clear Filters
+            Limpar Filtros
           </Button>
         )}
       </div>
@@ -85,7 +85,7 @@ export function FilterBar({ filters, onChange, onClear }: FilterBarProps) {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
         {/* Genre Filter */}
         <div className="space-y-2" data-genre-dropdown>
-          <label className="text-sm font-medium">Genres</label>
+          <label className="text-sm font-medium">Gêneros</label>
           <div className="relative">
             <Button
               variant="outline"

@@ -128,7 +128,7 @@ export function WatchlistTable({ movies, onRemoveMovie }: WatchlistTableProps) {
     },
     {
       id: "actions",
-      header: "Actions",
+      header: "Ações",
       cell: ({ row }) => {
         const movieId = row.original.id;
 

@@ -113,9 +113,9 @@ export default function DashboardPage() {
     <div className="container mx-auto px-4 py-6 space-y-6">
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-bold mb-2">Discover Movies</h1>
+        <h1 className="text-3xl font-bold mb-2">Descobrir Filmes</h1>
         <p className="text-muted-foreground">
-          Browse trending movies and search for your favorites
+          Navegue por filmes em alta e busque seus favoritos
         </p>
       </div>
 
@@ -123,7 +123,7 @@ export default function DashboardPage() {
       <div className="relative">
         <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
         <Input
-          placeholder="Search movies..."
+          placeholder="Buscar filmes..."
           value={searchQuery}
           onChange={(e) => handleSearchChange(e.target.value)}
           className="pl-10"
@@ -150,12 +150,14 @@ export default function DashboardPage() {
       {!isLoading && moviesData?.results.length === 0 && (
         <div className="flex flex-col items-center justify-center py-16 text-center">
           <div className="text-6xl mb-4">🎬</div>
-          <h3 className="text-xl font-semibold mb-2">No movies found</h3>
+          <h3 className="text-xl font-semibold mb-2">
+            Nenhum filme encontrado
+          </h3>
           <p className="text-muted-foreground mb-4">
-            Try adjusting your search or filters to find more results.
+            Tente ajustar sua busca ou filtros para encontrar mais resultados.
           </p>
           <Button onClick={handleClearFilters} variant="outline">
-            Clear Filters
+            Limpar Filtros
           </Button>
         </div>
       )}
@@ -180,11 +182,11 @@ export default function DashboardPage() {
               disabled={!hasPrevPage}
               variant="outline"
             >
-              Previous
+              Anterior
             </Button>
 
             <span className="text-sm text-muted-foreground">
-              Page <span className="font-semibold">{page}</span> of{" "}
+              Página <span className="font-semibold">{page}</span> de{" "}
               <span className="font-semibold">{totalPages}</span>
             </span>
 
@@ -193,7 +195,7 @@ export default function DashboardPage() {
               disabled={!hasNextPage}
               variant="outline"
             >
-              Next
+              Próxima
             </Button>
           </div>
         </>

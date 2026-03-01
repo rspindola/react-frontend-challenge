@@ -41,8 +41,8 @@ export function MovieDetailPage() {
     if (inWatchlist) {
       removeMovie(movie.id);
       toast({
-        title: "Removed from watchlist",
-        description: `${movie.title} has been removed from your watchlist.`,
+        title: "Removido da watchlist",
+        description: `${movie.title} foi removido da sua watchlist.`,
       });
     } else {
       addMovie({
@@ -53,8 +53,8 @@ export function MovieDetailPage() {
         voteAverage: movie.vote_average,
       });
       toast({
-        title: "Added to watchlist",
-        description: `${movie.title} has been added to your watchlist.`,
+        title: "Adicionado à watchlist",
+        description: `${movie.title} foi adicionado à sua watchlist.`,
       });
     }
   };
@@ -77,7 +77,7 @@ export function MovieDetailPage() {
     return (
       <div className="container mx-auto flex min-h-[60vh] items-center justify-center px-4 py-8">
         <Card className="max-w-md p-8 text-center">
-          <h2 className="mb-2 text-2xl font-semibold">Movie Not Found</h2>
+          <h2 className="mb-2 text-2xl font-semibold">Filme Não Encontrado</h2>
           <p className="mb-6 text-muted-foreground">
             We couldn't find the movie you're looking for. It may have been
             removed or the ID is invalid.
@@ -85,7 +85,7 @@ export function MovieDetailPage() {
           <Button asChild>
             <Link to="/dashboard">
               <ArrowLeft className="mr-2 h-4 w-4" />
-              Back to Dashboard
+              Voltar ao Dashboard
             </Link>
           </Button>
         </Card>
@@ -238,7 +238,7 @@ export function MovieDetailPage() {
 
             {/* Overview */}
             <div>
-              <h2 className="mb-2 text-xl font-semibold">Overview</h2>
+              <h2 className="mb-2 text-xl font-semibold">Sinopse</h2>
               <p className="text-muted-foreground leading-relaxed">
                 {movie.overview || "No overview available."}
               </p>
@@ -254,12 +254,12 @@ export function MovieDetailPage() {
               {inWatchlist ? (
                 <>
                   <BookmarkCheck className="mr-2 h-5 w-5" />
-                  In Watchlist
+                  Na Watchlist
                 </>
               ) : (
                 <>
                   <BookmarkPlus className="mr-2 h-5 w-5" />
-                  Add to Watchlist
+                  Adicionar à Watchlist
                 </>
               )}
             </Button>
@@ -269,7 +269,7 @@ export function MovieDetailPage() {
         {/* Cast section */}
         {mainCast.length > 0 && (
           <div className="mt-12">
-            <h2 className="mb-6 text-2xl font-semibold">Cast</h2>
+            <h2 className="mb-6 text-2xl font-semibold">Elenco</h2>
             {isLoadingCredits ? (
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8">
                 {Array.from({ length: 8 }).map((_, i) => (
