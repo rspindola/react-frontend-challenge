@@ -1,0 +1,5 @@
+# TMDB API Configuration
+# Get your API key from: https://www.themoviedb.org/settings/api
+VITE_TMDB_API_KEY=9d3de3fef711cdf262ff8fdecfb8ceff
+VITE_TMDB_BASE_URL=https://api.themoviedb.org/3
+VITE_TMDB_IMAGE_BASE_URL=https://image.tmdb.org/t/p
