@@ -49,6 +49,9 @@ lerna-debug.log*
 *.tmp
 *.temp
 .cache
+.git-rewrite-msgs.txt
+.git-rewrite.sh
+.commit-msg.txt
 
 # OS files
 Thumbs.db
